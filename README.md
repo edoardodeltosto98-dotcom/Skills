@@ -20,11 +20,12 @@ Qui è dove vengono salvate tutte le info riguardo le skill che si vogliono aggi
 
 `bash install.sh` esegue tutti i comandi sopra. Va rieseguito in ogni nuovo container; il login OAuth di Context7 resta da completare a mano.
 
-Nelle sessioni cloud l'hook SessionStart (`.claude/hooks/session-start.sh`, registrato in `.claude/settings.json`) lo esegue in automatico e lo salta se `install.sh` non è cambiato.
+Nelle sessioni cloud l'hook SessionStart (`.claude/hooks/session-start.sh`, registrato in `.claude/settings.json`) lo esegue in automatico e lo salta se `install.sh` non è cambiato. L'hook è asincrono: la sessione parte subito e le skill compaiono a installazione finita.
 
 ## Log
 
 - 2026-11-28: aggiunte le tre fonti di skill e Context7.
+- 2026-11-28: hook SessionStart reso asincrono; `skills-lock.json` resta nel repo.
 - 2026-11-28: aggiunto l'hook SessionStart che reinstalla le skill nelle sessioni cloud; elencate nel README le 22 skill per fonte.
 
 ## Copia delle skill
