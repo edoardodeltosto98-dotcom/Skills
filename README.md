@@ -23,3 +23,7 @@ Qui è dove vengono salvate tutte le info riguardo le skill che si vogliono aggi
 ## Log
 
 - 2026-11-28: aggiunte le tre fonti di skill e Context7.
+
+## Copia delle skill
+
+La cartella `skills-backup/` contiene una copia di tutte le skill installate al 2026-11-28 (22 skill: emilkowalski/skills, impeccable, design-taste-frontend). È solo un archivio di traccia: l'installazione vera avviene con `install.sh`.
