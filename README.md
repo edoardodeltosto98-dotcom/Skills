@@ -1,4 +1,4 @@
-# MoriaLTD-Skills
+Skills
 
 Qui è dove vengono salvate tutte le info riguardo le skill che si vogliono aggiungere.
 
