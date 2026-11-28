@@ -4,11 +4,11 @@ Qui è dove vengono salvate tutte le info riguardo le skill che si vogliono aggi
 
 ## Skill installate
 
-| Fonte | Comando |
-|---|---|
-| emilkowalski/skills | `npx skills@latest add emilkowalski/skills` |
-| pbakaus/impeccable | `npx skills add pbakaus/impeccable` |
-| Leonxlnx/taste-skill (design-taste-frontend) | `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` |
+| Fonte | Comando | Skill incluse |
+|---|---|---|
+| emilkowalski/skills | `npx skills@latest add emilkowalski/skills` | animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-emil, ask-sonner, break-ui, choreograph, emil-design-eng, find-animation-opportunities, gestures, improve-animations, learn-taste, mobile-native, pick-ui-library, prototype, remove-animations, review-animations, write-swift (20) |
+| pbakaus/impeccable | `npx skills add pbakaus/impeccable` | impeccable (1) |
+| Leonxlnx/taste-skill | `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` | design-taste-frontend (1) |
 
 ## Integrazioni
 
@@ -20,9 +20,12 @@ Qui è dove vengono salvate tutte le info riguardo le skill che si vogliono aggi
 
 `bash install.sh` esegue tutti i comandi sopra. Va rieseguito in ogni nuovo container; il login OAuth di Context7 resta da completare a mano.
 
+Nelle sessioni cloud l'hook SessionStart (`.claude/hooks/session-start.sh`, registrato in `.claude/settings.json`) lo esegue in automatico e lo salta se `install.sh` non è cambiato.
+
 ## Log
 
 - 2026-11-28: aggiunte le tre fonti di skill e Context7.
+- 2026-11-28: aggiunto l'hook SessionStart che reinstalla le skill nelle sessioni cloud; elencate nel README le 22 skill per fonte.
 
 ## Copia delle skill
 
